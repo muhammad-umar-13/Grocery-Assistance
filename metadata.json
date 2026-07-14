@@ -1,0 +1,6 @@
+{
+  "name": "Grocery Assistant",
+  "description": "A shared family shopping list application with real-time sync, voice input, and offline support.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

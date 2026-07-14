@@ -1,0 +1,37 @@
+{
+  "collections": {
+    "families": {
+      "familyCode": "string",
+      "ownerId": "string",
+      "name": "string",
+      "createdAt": "timestamp"
+    },
+    "users": {
+      "uid": "string",
+      "displayName": "string",
+      "familyId": "string",
+      "role": "string",
+      "joinedAt": "timestamp"
+    },
+    "items": {
+      "familyId": "string",
+      "name": "string",
+      "urduName": "string",
+      "category": "string",
+      "notes": "string",
+      "quantity": "number",
+      "isCompleted": "boolean",
+      "isFavorite": "boolean",
+      "addedBy": "string",
+      "createdAt": "timestamp",
+      "completedAt": "timestamp"
+    },
+    "joinRequests": {
+      "familyId": "string",
+      "userId": "string",
+      "displayName": "string",
+      "status": "string",
+      "createdAt": "timestamp"
+    }
+  }
+}
